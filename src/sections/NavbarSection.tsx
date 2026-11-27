@@ -30,14 +30,10 @@ export const NavbarSection: React.FC<NavbarSectionProps> = ({
           aria-label="FC ARENA VS OFFICIAL Home"
         >
           <img
-            src="assets/aistudio/fc-arena-logo.png"
-            onError={(e) => {
-              e.currentTarget.src =
-                'https://fc-arena-h2h.github.io/tournament.com/pwa-192x192.png?v=2';
-            }}
+            src="assets/aistudio/20261118_141748_358d61d2.png"
             alt="FC ARENA VS Logo"
             referrerPolicy="no-referrer"
-            className="w-8 h-8 sm:w-9 sm:h-9 rounded-lg object-cover border border-white/15 shrink-0"
+            className="w-8 h-8 sm:w-9 sm:h-9 rounded-lg object-contain bg-white p-0.5 border border-white/20 shrink-0"
           />
           <span className="font-editorial font-bold text-lg sm:text-2xl tracking-tight text-white uppercase">
             FC ARENA <span className="text-[#d9232e]">VS</span> OFFICIAL

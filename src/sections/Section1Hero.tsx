@@ -117,18 +117,14 @@ export const Section1Hero: React.FC<Section1HeroProps> = ({ t }) => {
 
             <a
               href="#app-download-store"
-              className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full border border-white/20 bg-[#151821] flex items-center justify-center overflow-hidden shrink-0 hover:border-[#d9232e] transition-colors"
+              className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full border border-white/25 bg-white flex items-center justify-center overflow-hidden shrink-0 hover:border-[#d9232e] transition-colors shadow-md"
               aria-label="FC Arena VS Official Emblem"
             >
               <img
-                src="assets/aistudio/fc-arena-logo.png"
-                onError={(e) => {
-                  e.currentTarget.src =
-                    'https://fc-arena-h2h.github.io/tournament.com/pwa-192x192.png?v=2';
-                }}
+                src="assets/aistudio/20261118_141748_358d61d2.png"
                 alt="FC Arena VS"
                 referrerPolicy="no-referrer"
-                className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover"
+                className="w-10 h-10 sm:w-11 sm:h-11 object-contain"
               />
             </a>
           </div>

@@ -161,7 +161,7 @@ const APP_SCREENSHOTS: AppScreenshot[] = [
 ];
 
 const APK_DOWNLOAD_URL =
-  'https://github.com/fc-arena-h2h/Tournament.app/releases/download/V2.4.5/FC.ARENA.VS.v.2.4.5.apk';
+  'https://github.com/fc-arena-h2h/Tournament.app/releases/download/V2.4.5/FC.ARENA.VS.V.2.4.5.apk';
 const LIVE_WEBSITE_URL = 'https://fc-arena-h2h.github.io/tournament.com';
 const OFFICIAL_TELEGRAM_URL = 'https://t.me/fcarenavsofficial';
 const OFFICIAL_FACEBOOK_URL =
@@ -476,16 +476,12 @@ export const Section2Welcome: React.FC<Section2WelcomeProps> = ({ t }) => {
             <div className="lg:col-span-7 space-y-6">
               <div className="flex items-start sm:items-center gap-4 sm:gap-6">
                 {/* App Squircle Icon */}
-                <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shadow-md border border-black/10 shrink-0 bg-[#0e1014]">
+                <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shadow-md border border-black/10 shrink-0 bg-white flex items-center justify-center p-1">
                   <img
-                    src="assets/aistudio/fc-arena-logo.png"
-                    onError={(e) => {
-                      e.currentTarget.src =
-                        'https://fc-arena-h2h.github.io/tournament.com/pwa-512x512.png?v=2';
-                    }}
+                    src="assets/aistudio/20261118_141748_358d61d2.png"
                     alt="FC ARENA VS App Icon"
                     referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-contain"
                   />
                 </div>
 
@@ -552,7 +548,7 @@ export const Section2Welcome: React.FC<Section2WelcomeProps> = ({ t }) => {
               {/* Primary APK Download Button */}
               <a
                 href={APK_DOWNLOAD_URL}
-                download="FC.ARENA.VS.v.2.4.5.apk"
+                download="FC.ARENA.VS.V.2.4.5.apk"
                 className="w-full py-3.5 px-6 rounded-xl bg-[#01875f] hover:bg-[#016f4e] active:scale-[0.99] text-white font-semibold text-sm sm:text-base tracking-wide flex items-center justify-center gap-2.5 shadow-[0_8px_20px_rgba(1,135,95,0.25)] transition-all cursor-pointer whitespace-nowrap"
               >
                 <Download className="w-5 h-5 shrink-0" />
@@ -797,7 +793,7 @@ export const Section2Welcome: React.FC<Section2WelcomeProps> = ({ t }) => {
                   <div className="flex items-center justify-between py-1.5">
                     <span className="text-zinc-500">{t.infoPackageFormat}</span>
                     <span className="font-mono text-xs font-semibold text-[#0e1014]">
-                      FC.ARENA.VS.v.2.4.5.apk
+                      FC.ARENA.VS.V.2.4.5.apk
                     </span>
                   </div>
                 </div>

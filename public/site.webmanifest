@@ -8,12 +8,12 @@
   "theme_color": "#d9232e",
   "icons": [
     {
-      "src": "https://fc-arena-h2h.github.io/tournament.com/pwa-192x192.png?v=2",
+      "src": "assets/aistudio/20261118_141748_358d61d2.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://fc-arena-h2h.github.io/tournament.com/pwa-512x512.png?v=2",
+      "src": "assets/aistudio/20261118_141748_358d61d2.png",
       "sizes": "512x512",
       "type": "image/png"
     }

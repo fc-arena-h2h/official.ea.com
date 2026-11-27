@@ -8,7 +8,7 @@ interface Section5FinalCtaProps {
 }
 
 const APK_DOWNLOAD_URL =
-  'https://github.com/fc-arena-h2h/Tournament.app/releases/download/V2.4.5/FC.ARENA.VS.v.2.4.5.apk';
+  'https://github.com/fc-arena-h2h/Tournament.app/releases/download/V2.4.5/FC.ARENA.VS.V.2.4.5.apk';
 const OFFICIAL_TELEGRAM_URL = 'https://t.me/fcarenavsofficial';
 const OFFICIAL_FACEBOOK_URL =
   'https://www.facebook.com/profile.php?id=61595965529079';
@@ -67,7 +67,7 @@ export const Section5FinalCta: React.FC<Section5FinalCtaProps> = ({
             <div className="-mt-5 relative z-30 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <a
                 href={APK_DOWNLOAD_URL}
-                download="FC.ARENA.VS.v.2.4.5.apk"
+                download="FC.ARENA.VS.V.2.4.5.apk"
                 className="inline-flex items-center gap-2.5 bg-[#01875f] hover:bg-[#016d4d] text-white font-mono text-xs uppercase tracking-[0.14em] font-bold px-6 py-3.5 rounded-xl shadow-[0_14px_30px_rgba(1,135,95,0.35)] hover:-translate-y-0.5 transition-all whitespace-nowrap"
               >
                 <Download className="w-4 h-4 shrink-0" />
@@ -122,10 +122,10 @@ export const Section5FinalCta: React.FC<Section5FinalCtaProps> = ({
         <footer className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-zinc-400">
           <div className="flex items-center gap-3">
             <img
-              src="assets/aistudio/fc-arena-logo.png"
+              src="assets/aistudio/20261118_141748_358d61d2.png"
               alt="FC Arena VS Logo"
               referrerPolicy="no-referrer"
-              className="w-7 h-7 rounded-md object-cover border border-white/15"
+              className="w-7 h-7 rounded-md object-contain bg-white p-0.5 border border-white/20"
             />
             <span className="font-semibold text-white">
               FC ARENA VS OFFICIAL
