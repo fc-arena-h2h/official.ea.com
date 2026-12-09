@@ -548,7 +548,7 @@ export const Section2Welcome: React.FC<Section2WelcomeProps> = ({ t }) => {
               {/* Primary APK Download Button */}
               <a
                 href={APK_DOWNLOAD_URL}
-                download="FC.ARENA.VS.V.2.4.5.apk"
+                download="FC.ARENA.VS.v2.4.5.apk"
                 className="w-full py-3.5 px-6 rounded-xl bg-[#01875f] hover:bg-[#016f4e] active:scale-[0.99] text-white font-semibold text-sm sm:text-base tracking-wide flex items-center justify-center gap-2.5 shadow-[0_8px_20px_rgba(1,135,95,0.25)] transition-all cursor-pointer whitespace-nowrap"
               >
                 <Download className="w-5 h-5 shrink-0" />
@@ -793,7 +793,7 @@ export const Section2Welcome: React.FC<Section2WelcomeProps> = ({ t }) => {
                   <div className="flex items-center justify-between py-1.5">
                     <span className="text-zinc-500">{t.infoPackageFormat}</span>
                     <span className="font-mono text-xs font-semibold text-[#0e1014]">
-                      FC.ARENA.VS.V.2.4.5.apk
+                      FC.ARENA.VS.v2.4.5.apk
                     </span>
                   </div>
                 </div>
