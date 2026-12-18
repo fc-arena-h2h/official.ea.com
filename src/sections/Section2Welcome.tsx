@@ -161,7 +161,7 @@ const APP_SCREENSHOTS: AppScreenshot[] = [
 ];
 
 const APK_DOWNLOAD_URL =
-  'https://github.com/fc-arena-h2h/Tournament.app/releases/download/V2.4.5/FC.ARENA.VS.V.2.4.5.apk';
+  'https://github.com/fc-arena-h2h/Tournament.app/releases/download/V2.4.5/FC.ARENA.VS.v2.4.5.apk';
 const LIVE_WEBSITE_URL = 'https://fc-arena-h2h.github.io/tournament.com';
 const OFFICIAL_TELEGRAM_URL = 'https://t.me/fcarenavsofficial';
 const OFFICIAL_FACEBOOK_URL =
