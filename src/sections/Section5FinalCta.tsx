@@ -67,7 +67,8 @@ export const Section5FinalCta: React.FC<Section5FinalCtaProps> = ({
             <div className="-mt-5 relative z-30 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <a
                 href={APK_DOWNLOAD_URL}
-                download="FC.ARENA.VS.v2.4.5.apk"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2.5 bg-[#01875f] hover:bg-[#016d4d] text-white font-mono text-xs uppercase tracking-[0.14em] font-bold px-6 py-3.5 rounded-xl shadow-[0_14px_30px_rgba(1,135,95,0.35)] hover:-translate-y-0.5 transition-all whitespace-nowrap"
               >
                 <Download className="w-4 h-4 shrink-0" />
